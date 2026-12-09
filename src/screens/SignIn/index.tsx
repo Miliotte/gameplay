@@ -15,8 +15,6 @@ export function SignIn(){
     <View style={styles.container}>
         <StatusBar
             barStyle="light-content"
-            backgroundColor="transparent"
-            translucent
         />
 
       <Image 
